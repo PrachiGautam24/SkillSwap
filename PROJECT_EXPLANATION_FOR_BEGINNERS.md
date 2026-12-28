@@ -37,12 +37,15 @@ Think of building an app like building a house. You need different materials:
 
 ### 3. **H2 Database** - Where Data is Stored
 - **What it is:** A database is like a super-organized digital filing cabinet that stores all your information.
+- **Why H2?** It's embedded (no server needed!), portable (one file), and perfect for desktop apps like SkillSwap.
 - **In SkillSwap:** It remembers:
   - Your username and password
   - Your skills and profile
   - All the sessions you created
   - Messages between students
   - Ratings you gave and received
+
+> 💡 **Want to know more?** Read [WHY_H2_DATABASE.md](WHY_H2_DATABASE.md) for a complete comparison with MySQL, PostgreSQL, and other databases!
 
 ### 4. **BCrypt** - Password Security
 - **What it is:** A special way to scramble passwords so hackers can't steal them.
